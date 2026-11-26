@@ -1,0 +1,25 @@
+
+@use "variables" as *;
+@use "mixins" as *;
+
+.header {
+    background-color: $color-dark;
+    color: $color-white;
+    padding: $spacing-medium 50px;
+
+    @include flex-between;
+
+    nav {
+        display: flex;
+        gap: $spacing-medium;
+
+        a {
+            color: $color-white;
+            text-decoration: none;
+
+            &:hover {
+                color: $color-primary;
+            }
+        }
+    }
+}

@@ -1,0 +1,78 @@
+
+@use "variables" as *;
+@use "mixins" as *;
+
+.products {
+    padding: 40px 50px;
+    text-align: center;
+
+    h2 {
+        margin-bottom: 30px;
+    }
+
+.product-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+.product {
+        background-color: $color-white;
+        padding: 25px;
+        width: 220px;
+        flex: 0 0 220px;
+        border-radius: $border-radius;
+        box-shadow: $box-shadow;
+        text-align: center;
+
+.product-image {
+            width: 100%;
+            height: 150px;
+            margin-bottom: 15px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                display: block;
+            }
+        }
+
+        h3 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: $color-primary;
+            font-weight: bold;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .products {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .products {
+        .product-container {
+            flex-wrap: wrap;
+        }
+
+        .product {
+            width: 220px;
+            flex: 0 0 220px;
+        }
+    }
+}

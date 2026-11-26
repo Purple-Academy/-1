@@ -1,0 +1,17 @@
+
+@use "variables" as *;
+
+.hero {
+    text-align: center;
+    padding: 70px $spacing-medium;
+    background-color: $color-hero;
+
+    h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    p {
+        margin-bottom: $spacing-medium;
+    }
+}
